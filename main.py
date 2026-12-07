@@ -1,4 +1,5 @@
 from pathlib import Path
+from statistical_analysis import run_statistical_analysis
 
 import pandas as pd
 
@@ -36,6 +37,7 @@ def show_menu():
     [4] Generar graficos cientificos
     [5] Consultar resultados experimentales
     [6] Ejecutar flujo experimental completo
+    [7] Ejecutar analisis estadistico
     [0] Salir
     """)
 
@@ -251,6 +253,8 @@ def complete_pipeline():
 
     generate_all_figures()
 
+    run_statistical_analysis()
+
     consult_results()
 
     print("\nFlujo experimental finalizado.")
@@ -264,7 +268,8 @@ def main():
         "3": execute_experiments,
         "4": generate_all_figures,
         "5": consult_results,
-        "6": complete_pipeline
+        "6": complete_pipeline,
+        "7": run_statistical_analysis
     }
 
     while True:
