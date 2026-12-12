@@ -160,7 +160,7 @@ Los resultados definitivos deben obtenerse de los CSV de esta implementación. N
 - La saturación es sintética y no representa una medición de hardware real.
 - No constituye una implementación en el kernel de un sistema operativo.
 
-## Artículo científico
+## Artículo
 
 *AdaptSched: diseño y evaluación experimental de un algoritmo de planificación de CPU con quantum adaptativo basado en la mediana de los tiempos de ejecución restantes.*
 
@@ -168,5 +168,5 @@ Trabajo académico elaborado bajo las normas APA, séptima edición.
 
 ## Autores
 
-Integrantes del proyecto AdaptSched: Machaca Mejia Josse Luis
-Curso: Sistemas Operativos.
+- Integrantes del proyecto AdaptSched: Machaca Mejia Josse Luis
+- Curso: Sistemas Operativos.
